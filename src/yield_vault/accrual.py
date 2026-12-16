@@ -1,2 +1,2 @@
 def accrue(principal, rate):
-    return principal * (1 + rate)
+    return round(principal * (1 + rate), 6)
